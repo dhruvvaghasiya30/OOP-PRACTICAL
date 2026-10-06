@@ -20,6 +20,7 @@
 
 # VS Code
 .vscode/
+.venv/
 
 # Operating System Files
 Thumbs.db
