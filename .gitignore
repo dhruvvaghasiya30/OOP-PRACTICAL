@@ -1,0 +1,34 @@
+# Compiled Binaries and Executables
+*.exe
+*.out
+*.bin
+*.app
+
+# Intermediate and Object Files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Debug and Symbol Files
+*.pdb
+*.ilk
+*.idb
+
+# VS Code User Workspace State
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/c_cpp_properties.json
+
+# Operating System Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary & Log Files
+*.tmp
+*.log
