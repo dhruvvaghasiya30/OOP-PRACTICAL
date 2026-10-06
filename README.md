@@ -32,10 +32,6 @@ This repository demonstrates fundamental and advanced Object-Oriented Programmin
 
 ```text
 OOP-PRACTICAL/
-├── .vscode/                     # VS Code configuration for C++ build & debug
-│   ├── c_cpp_properties.json   # IntelliSense and compiler path settings
-│   ├── launch.json             # GDB debugger configuration
-│   └── tasks.json              # Automated g++ build task
 ├── output/                      # Screenshots of verified program outputs
 │   ├── practical_1_output.jpg  # Terminal execution for Practical 1
 │   └── practical_2_output.jpg  # Terminal execution for Practical 2

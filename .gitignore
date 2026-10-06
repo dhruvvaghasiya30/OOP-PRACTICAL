@@ -18,11 +18,8 @@
 *.ilk
 *.idb
 
-# VS Code User Workspace State
-.vscode/*
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/c_cpp_properties.json
+# VS Code
+.vscode/
 
 # Operating System Files
 Thumbs.db
@@ -32,4 +29,3 @@ Desktop.ini
 # Temporary & Log Files
 *.tmp
 *.log
-
