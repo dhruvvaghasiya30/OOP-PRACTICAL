@@ -32,17 +32,17 @@ This repository demonstrates fundamental and advanced Object-Oriented Programmin
 
 ```text
 OOP-PRACTICAL/
-├── .vscode/                                    # VS Code configuration for C++ build & debug
-│   ├── c_cpp_properties.json                  # IntelliSense and compiler path settings
-│   ├── launch.json                            # GDB debugger configuration
-│   └── tasks.json                             # Automated g++ build task
-├── output/                                     # Screenshots of verified program outputs
-│   ├── Practical_01_Output.jpg                # Terminal execution for Practical 1
-│   └── Practical_02_Output.jpg                # Terminal execution for Practical 2
-├── .gitignore                                  # Excludes binaries (*.exe, *.obj) and cache
-├── Practical_01_Book_Inventory_System.cpp     # Source code for Practical 1
-├── Practical_02_Student_Record_System.cpp     # Source code for Practical 2
-└── README.md                                  # Repository documentation
+├── .vscode/                     # VS Code configuration for C++ build & debug
+│   ├── c_cpp_properties.json   # IntelliSense and compiler path settings
+│   ├── launch.json             # GDB debugger configuration
+│   └── tasks.json              # Automated g++ build task
+├── output/                      # Screenshots of verified program outputs
+│   ├── practical_1_output.jpg  # Terminal execution for Practical 1
+│   └── practical_2_output.jpg  # Terminal execution for Practical 2
+├── .gitignore                   # Excludes binaries (*.exe, *.obj) and cache
+├── practical_1.cpp              # Source code for Practical 1
+├── practical_2.cpp              # Source code for Practical 2
+└── README.md                    # Repository documentation
 ```
 
 ---
@@ -51,7 +51,7 @@ OOP-PRACTICAL/
 
 ### Practical 1: Digital Book Inventory System
 
-- **Source File**: [`Practical_01_Book_Inventory_System.cpp`](./Practical_01_Book_Inventory_System.cpp)
+- **Source File**: [`practical_1.cpp`](./practical_1.cpp)
 - **Objective**: Create a class `Book` with attributes to record and display book information in a digital library/store inventory.
 
 #### Key OOP Concepts
@@ -76,13 +76,13 @@ Price : 500
 ```
 
 #### Output Screenshot
-![Practical 1 Output](output/Practical_01_Output.jpg)
+![Practical 1 Output](output/practical_1_output.jpg)
 
 ---
 
 ### Practical 2: College Record Digitization System
 
-- **Source File**: [`Practical_02_Student_Record_System.cpp`](./Practical_02_Student_Record_System.cpp)
+- **Source File**: [`practical_2.cpp`](./practical_2.cpp)
 - **Objective**: Develop an interactive, menu-driven College Record Digitization System that supports adding students, viewing all records, and searching a student by their unique Roll Number.
 
 #### Key OOP Concepts
@@ -149,7 +149,7 @@ Exiting system. Goodbye!
 ```
 
 #### Output Screenshot
-![Practical 2 Output](output/Practical_02_Output.jpg)
+![Practical 2 Output](output/practical_2_output.jpg)
 
 ---
 
@@ -164,24 +164,24 @@ Exiting system. Goodbye!
 #### Practical 1
 ```bash
 # Compile
-g++ Practical_01_Book_Inventory_System.cpp -o Practical_01.exe
+g++ practical_1.cpp -o practical_1.exe
 
 # Run (Windows)
-.\Practical_01.exe
+.\practical_1.exe
 ```
 
 #### Practical 2
 ```bash
 # Compile
-g++ Practical_02_Student_Record_System.cpp -o Practical_02.exe
+g++ practical_2.cpp -o practical_2.exe
 
 # Run (Windows)
-.\Practical_02.exe
+.\practical_2.exe
 ```
 
 ### Running in Visual Studio Code
 1. Open the project folder in VS Code.
-2. Open any practical `.cpp` file.
+2. Open any `practical_n.cpp` file.
 3. Click the **Play / Run Code** button in the top-right corner, or press `Ctrl + F5` to compile and run directly in the terminal.
 
 ---
