@@ -20,7 +20,7 @@ C++ practical programs for Object-Oriented Programming. Each practical has its o
 | 14 | Employee File Handling | [practical_14.cpp](Practical-14/practical_14.cpp) | [PNG](Practical-14/practical_14_output.png) |
 | 15 | File Create, Update, and Read | [practical_15.cpp](Practical-15/practical_15.cpp) | [PNG](Practical-15/practical_15_output.png) |
 
-Practicals 1-9 also retain their original JPEG screenshots in their folders.
+All practical output screenshots are PNG files.
 
 ## Generate Screenshots
 
