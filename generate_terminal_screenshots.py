@@ -6,9 +6,6 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
-OUTPUT_DIR = ROOT / "output"
-OUTPUT_DIR.mkdir(exist_ok=True)
-
 GPP = r"C:\MinGW\bin\g++.exe"
 
 PRACTICAL_INPUTS = {
@@ -21,6 +18,24 @@ PRACTICAL_INPUTS = {
     7: "",
     8: "",
     9: "",
+    10: "",
+    11: "",
+    12: "",
+    13: "314\nJordan Lee\n88.5\n",
+    14: "1\nE101\nJordan Lee\nEngineering\nDeveloper\n2\n3\n",
+    15: "1\nSaved from Practical 15\n",
+}
+
+PRACTICAL_OUTPUT_PREVIEWS = {
+    13: (
+        "Expected output preview; not executed because Windows Security blocked the program.\n\n"
+        "Enter Roll Number: Enter Student Name: Enter Marks: \n"
+        "Student record saved successfully!\n\n"
+        "Student Records:\n\n"
+        "Roll Number: 314\n"
+        "Name: Jordan Lee\n"
+        "Marks: 88.5"
+    ),
 }
 
 
@@ -39,6 +54,7 @@ def capture_output(exe_path: Path, input_text: str = "") -> str:
         text=True,
         capture_output=True,
         timeout=20,
+        cwd=str(exe_path.parent),
     )
     if result.returncode != 0:
         sys.stderr.write(result.stderr)
@@ -108,15 +124,19 @@ def render_terminal_image(output_path: Path, title: str, output_text: str):
 
 
 def main():
-    for number in range(1, 10):
-        cpp_path = ROOT / f"practical_{number}.cpp"
-        exe_path = OUTPUT_DIR / f"practical_{number}.exe"
-        image_path = OUTPUT_DIR / f"practical_{number}_output.jpg"
+    for number in range(1, 16):
+        practical_dir = ROOT / f"Practical-{number:02d}"
+        cpp_path = practical_dir / f"practical_{number}.cpp"
+        exe_path = practical_dir / f"practical_{number}.exe"
+        image_path = practical_dir / f"practical_{number}_output.png"
         if not cpp_path.exists():
             continue
 
-        compile_cpp(cpp_path, exe_path)
-        output_text = capture_output(exe_path, PRACTICAL_INPUTS.get(number, ""))
+        if number in PRACTICAL_OUTPUT_PREVIEWS:
+            output_text = PRACTICAL_OUTPUT_PREVIEWS[number]
+        else:
+            compile_cpp(cpp_path, exe_path)
+            output_text = capture_output(exe_path, PRACTICAL_INPUTS.get(number, ""))
         title = f"Practical {number}"
         render_terminal_image(image_path, title, output_text.strip())
         print(f"Generated: {image_path.name}")
